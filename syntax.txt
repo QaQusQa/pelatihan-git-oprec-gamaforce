@@ -1,0 +1,6 @@
+git checkout -b cobabranch
+git branch
+git checkout cobabranch
+git add .
+git commit -m "coba branch"
+git push -u origin cobabranch
